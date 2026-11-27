@@ -38,7 +38,8 @@ content:
           media: branding-images
       - { name: telegramUsername, label: آیدی تلگرام, type: string }
       - { name: currency, label: واحد پول, type: string }
-      ۷- { name: priceIncreasePercent, label: درصد افزایش قیمت محصولات, type: number }
+      ۷- { name: 
+      - { name: priceIncreasePercent, label: درصد افزایش قیمت محصولات, type: number }priceIncreasePercent, label: درصد افزایش قیمت محصولات, type: number }
       - { name: backgroundColor, label: رنگ زمینه, type: string }
       - { name: surfaceColor, label: رنگ کارت‌ها, type: string }
       - { name: textColor, label: رنگ متن, type: string }
