@@ -3,14 +3,14 @@ media:
   - name: product-images
     label: تصاویر محصولات
     input: assets/images/products
-    output: /assets/images/products
+    output: assets/images/products
     extensions: [jpg, jpeg, png, webp]
     categories: [image]
 
   - name: branding-images
     label: تصاویر هویت فروشگاه
     input: assets/images/branding
-    output: /assets/images/branding
+    output: assets/images/branding
     extensions: [jpg, jpeg, png, webp, svg]
     categories: [image]
 
