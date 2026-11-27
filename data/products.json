@@ -5,10 +5,16 @@
     "brand": "شو",
     "category": "پوست",
     "price": 199976,
-    "image": "assets/images/products/download.jpg",
+    "image": "/assets/images/products/download.jpg",
     "available": true
   },
   {
-    "available": false
+    "id": "2",
+    "name": "رنگ مو",
+    "brand": "لالیک",
+    "category": "مو",
+    "price": 123438,
+    "image": "/assets/images/products/images (1).jpg",
+    "available": true
   }
 ]
